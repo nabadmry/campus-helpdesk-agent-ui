@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Campus Helpdesk Agent</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-header">
+      <img src="/static/img/logo.png" class="logo">
+      <h2>Campus Helpdesk Agent</h2>
+      <button id="modeToggle">🌙</button>
+    </div>
+    <div id="chat-box" class="chat-box"></div>
+    <div class="chat-footer">
+      <input type="text" id="user-input" placeholder="Ask me anything...">
+      <button id="send-btn">Send</button>
+    </div>
+    <div class="quick-actions">
+      <button onclick="sendQuick('Show me Monday timetable')">📅 Timetable</button>
+      <button onclick="sendQuick('Upcoming events')">🎉 Events</button>
+      <button onclick="sendQuick('Faculty contacts')">📞 Contacts</button>
+      <button onclick="sendQuick('Library hours')">❓ FAQ</button>
+    </div>
+  </div>
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

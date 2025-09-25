@@ -1,0 +1,31 @@
+{
+  "timetable": {
+    "monday": [
+      "9 AM - Math",
+      "11 AM - Physics",
+      "2 PM - Computer Lab"
+    ],
+    "friday": [
+      "9 AM - AI",
+      "11 AM - Statistics"
+    ]
+  },
+  "events": [
+    {
+      "name": "Tech Fest",
+      "date": "2025-10-15"
+    },
+    {
+      "name": "Cultural Day",
+      "date": "2025-11-01"
+    }
+  ],
+  "faculty": {
+    "Prof. Sharma": "sharma@college.edu",
+    "Dr. Mehta": "mehta@college.edu"
+  },
+  "faq": {
+    "library hours": "Library is open from 9 AM to 6 PM, Monday to Saturday.",
+    "exam form deadline": "Semester exams begin on 2025-12-10."
+  }
+}
